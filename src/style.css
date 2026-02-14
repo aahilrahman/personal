@@ -1,0 +1,23 @@
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width:300px;
+    border-radius: 15px;
+}
+
+.card {
+    margin: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    width:300px;
+    padding:20px;
+    background-color:rgb(37, 19, 58);
+    border-radius: 15px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(18, 0, 58);
+    color: rgb(255, 244, 244)
+}
